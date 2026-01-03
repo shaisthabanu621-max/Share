@@ -1,0 +1,8 @@
+{
+  "name": "School Status Maker AI",
+  "description": "Create professional WhatsApp and Instagram status updates for school events like Festivals, Birthdays, and Annual Days using AI-powered image generation and voice commands in English and Hindi.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
